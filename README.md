@@ -68,13 +68,24 @@ The dataset is organized into three folders: `train`, `test`, and `val`, contain
 
 ---
 
+## ⚙️ Installation & Usage
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/your-username/Pneumonia-Detection-XRay.git
+   cd Pneumonia-Detection-XRay
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+3. Open and run the notebook:
+   ```bash
+   jupyter notebook notebooks/Pneumonia_Detection.ipynb
+
+
+---
+
 ## 🚀 Future Improvements
 
 - Integration with **YOLOv8** for lung region detection and infection localization.  
 - Addition of **Grad-CAM visualization** for model explainability.  
 - Deployment as a **web-based diagnostic tool** for real-time use.
-
----
-
-## 🧩 Project Structure
-
